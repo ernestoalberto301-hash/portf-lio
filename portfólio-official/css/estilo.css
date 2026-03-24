@@ -1,0 +1,94 @@
+/* ===================== */
+/* RESET E BASE */
+/* ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* ===================== */
+/* ANIMAÇÕES */
+/* ===================== */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+    animation: fadeIn 1s ease forwards;
+}
+
+.animate-fadeUp {
+    animation: fadeUp 1s ease forwards;
+}
+
+/* ===================== */
+/* HOVER E TRANSIÇÃO */
+/* ===================== */
+.hover-scale {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ===================== */
+/* BOTÕES */
+/* ===================== */
+button, a.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* ===================== */
+/* FORMULÁRIO */
+/* ===================== */
+input, textarea {
+    width: 100%;
+    background-color: #2d2d2d;
+    border: none;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 0 2px #7c3aed; /* cor roxa */
+}
+
+/* ===================== */
+/* SEÇÕES COM GRADIENTE */
+/* ===================== */
+.section-gradient {
+    background: linear-gradient(to right, #7c3aed, #4f46e5);
+    color: white;
+}
+
+/* ===================== */
+/* RESPONSIVO ADICIONAL */
+/* ===================== */
+@media(max-width:768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 2rem; }
+    .container { padding: 0 1rem; }
+}
